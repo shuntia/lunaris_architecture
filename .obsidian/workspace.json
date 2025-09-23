@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "e86cba00b0930ce1",
+        "id": "daa6d05137d3300d",
         "type": "tabs",
         "children": [
           {
-            "id": "f81f2c30ab3f4839",
+            "id": "2e3e8139dbddaa7c",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -178,7 +178,7 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "f81f2c30ab3f4839",
+  "active": "a7a95bafa95c43c5",
   "lastOpenFiles": [
     "Overview/Architecture Overview.md",
     "Overview/General Information.md",
